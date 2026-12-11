@@ -1,0 +1,47 @@
+# Bu dosyayı 'ayarlar.txt' adıyla kopyalayıp gizli değerleri doldur.
+# ayarlar.txt .gitignore içinde; asla GitHub'a yüklenmez.
+# ================= Fırsat Radarı ayarları =================
+# 1) @BotFather -> bot token, ADMIN_IDS -> kendi Telegram kullanıcı ID'n
+BOT_TOKEN=
+TARGET_CHANNEL_ID=@trfirsatradari
+ADMIN_IDS=
+
+# 2) my.telegram.org -> API development tools sayfasındaki api_hash (kopyala ikonuyla, küçük harf f ile başlar)
+API_ID=
+API_HASH=
+SESSION_NAME=firsat_radari
+
+# Affiliate onayları gelince doldurulacak
+AMAZON_AFFILIATE_TAG=
+# Örn: https://ag.example.com/?url={encoded_url}
+HB_AFFILIATE_TEMPLATE=
+
+# Başlangıçta dinlenecek kaynak kanallar (virgülle). Sonradan /kaynak_ekle ile eklenebilir.
+DEFAULT_SOURCE_CHANNELS=firsattayfa
+
+# Yayın: approval (önce bana sor) | auto (direkt kanala)
+PUBLISH_MODE=approval
+DEDUP_HOURS=12
+COUPON_SCAN_INTERVAL_MINUTES=30
+MIGROS_SCAN_INTERVAL_MINUTES=45
+ENABLE_COUPON_SCANNER=true
+ENABLE_MIGROS_SCANNER=true
+
+# Link Kısaltma (isgd | kutt | none)
+SHORTENER_PROVIDER=isgd
+KUTT_API_KEY=
+# Amazon affiliate onayı gelince SHORTEN_AMAZON=false yap (Amazon kuralı)
+SHORTEN_AMAZON=true
+SHORTEN_HB=true
+SHORTEN_MIGROS=true
+SHORTEN_OTHER=true
+
+# İleri ayar: taranacak sayfalar (virgülle). Site yapısı değişirse buradan güncellenir.
+# MIGROS_URLS=https://www.migros.com.tr/kampanyalar,https://www.migros.com.tr/tikla-gel-al
+# AMAZON_COUPON_URLS=https://www.amazon.com.tr/coupons,https://www.amazon.com.tr/deals
+# HB_CAMPAIGN_URLS=https://www.hepsiburada.com/kampanyalar
+
+# Amazon Creators API (opsiyonel)
+AMAZON_API_CLIENT_ID=
+AMAZON_API_CLIENT_SECRET=
+AMAZON_API_VERSION=3.2

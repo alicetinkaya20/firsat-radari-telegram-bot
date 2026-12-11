@@ -1,0 +1,12 @@
+# Gizli bilgiler - asla yüklenmez
+ayarlar.txt
+.env
+*.session
+*.session-journal
+# Çalışma verileri
+*.db
+logs/
+media/
+.venv/
+__pycache__/
+*.pyc

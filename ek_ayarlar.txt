@@ -1,0 +1,27 @@
+# Gizli olmayan ek ayarlar (bot her açılışta okur)
+
+# Hepsiburada Link Gelir: HB uygulamasında bir ürünü "Paylaş" ile paylaşınca çıkan linkin
+# ? işaretinden sonraki kısmı (ftid=...&utm_...&wt_inf=affiliate). magaza= ve url_src= kısmı gerekmez.
+HB_AFFILIATE_PARAMS=
+
+# Kampanyalar için otomatik kart görseli üret (true/false)
+MAKE_CARDS=true
+
+# Yayın modu: auto = fırsatlar doğrudan kanala, approval = önce bana sor
+FORCE_PUBLISH_MODE=auto
+
+# Link kısaltma kapalı (is.gd bu ağda çalışmıyor). Açmak için: isgd veya kutt
+SHORTENER_PROVIDER=none
+
+# Amazon Gelir Ortaklığı onayı gelince mağaza kimliğini buraya yaz (ör. firsatradari-21)
+AMAZON_AFFILIATE_TAG=
+
+# --- Amazon Creators API (resmi API) ---
+# Kimlik bilgilerini (AMAZON_API_CLIENT_ID / AMAZON_API_CLIENT_SECRET / AMAZON_API_VERSION)
+# GİZLİ oldukları için ayarlar.txt dosyasına yaz. Bu dosyadan sadece tarama ayarları:
+AMAZON_API_INTERVAL_MINUTES=10
+AMAZON_DEALS_MIN_SAVING=20
+DEPO_MIN_DISCOUNT_PERCENT=10
+
+# Dinlenecek kaynak kanallar (virgülle). Telegram'dan /kaynak_ekle ile de eklenebilir.
+DEFAULT_SOURCE_CHANNELS=firsattayfa,depoindirim
